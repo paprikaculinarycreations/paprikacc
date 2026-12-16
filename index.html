@@ -39,6 +39,16 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237b1e18'/%3E%3Cpath d='M19 47V17h14c10 0 16 5 16 14s-6 14-16 14h-5v2H19zm9-10h5c5 0 8-2 8-6s-3-6-8-6h-5v12z' fill='%23f5d79a'/%3E%3C/svg%3E">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodService","name":"Paprika Culinary Creations","url":"https://paprikaculinarycreations.com/","email":"paprikachef1@gmail.com","telephone":"+27 76 600 3133","founder":{"@type":"Person","name":"Jose De Freitas"},"areaServed":"Johannesburg and surrounding areas","description":"Private chef, residence dining, weekly meal preparation and bespoke event catering in Johannesburg."}</script>  <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"ca04a7227a594ed24747552543d26b4e"})});</script>
 
+<!-- CHANGED: Review cards using the existing website colours -->
+  <style>
+    .client-reviews { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:2rem 0; }
+    .client-review { padding:1.5rem; border:1px solid var(--line); background:var(--white); }
+    .client-review-featured { grid-column:1 / -1; }
+    .client-review h3 { font-size:1.4rem; }
+    .client-review blockquote { margin:0; }
+    .review-author { color:var(--paprika); }
+    @media(max-width:900px) { .client-reviews { grid-template-columns:1fr; } }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -163,6 +173,29 @@
     <section class="section" id="reviews" aria-labelledby="reviews-heading">
       <h2 id="reviews-heading">Share your Paprika experience</h2>
       <p>Have we cooked for you? We’d love to hear about your experience. Your review helps other clients get to know Paprika Culinary Creations.</p>
+      <!-- CHANGED: Four distinct client reviews supplied from Bark -->
+      <div class="client-reviews">
+        <article class="client-review client-review-featured" aria-label="Review by Michelle Dirker">
+          <p class="review-author"><strong>Michelle Dirker</strong> · <time datetime="2026-11-16">16 Nov 2026</time> · Bark</p>
+          <p aria-label="5 out of 5 stars">★★★★★</p><h3>5 STARS – AN ABSOLUTELY UNFORGETTABLE EVENING!</h3>
+          <blockquote><p>What an incredible culinary experience! We had the absolute pleasure of enjoying an unforgettable evening with Paprika Culinary Creations, and WOW, did they exceed our expectations!</p><p>A massive thank you to José, whose passion, creativity, and culinary talent shone through in every dish. The food was nothing short of spectacular – beautifully presented, bursting with flavour, and absolutely delicious from start to finish!</p><p>The pairing with Iona Wines was simply outstanding. Every dish complemented the wines beautifully, creating a truly memorable dining experience.</p><p>A special mention must also go to Chris and Momo, who looked after us so wonderfully throughout the evening. Their friendly, attentive, and professional service added that extra special touch to an already amazing occasion.</p><p>Paprika Culinary Creations, you truly outdid yourselves! It is an absolute pleasure to give you a well-deserved FIVE-STAR REVIEW! ⭐⭐⭐⭐⭐</p><p>Thank you for making our evening so special. We cannot wait to collaborate with you again on another event!</p><p>Highly recommended to anyone looking for exceptional food, outstanding service, and a truly memorable culinary experience! 🍷🍽️👏</p></blockquote>
+        </article>
+        <article class="client-review" aria-label="Review by Wikus Mitchell">
+          <p class="review-author"><strong>Wikus Mitchell</strong> · <time datetime="2026-11-14">14 Nov 2026</time> · Bark</p>
+          
+          <blockquote><p>We used Paprika Culinary Creations for our Iona wine evening, and they were outstanding. The food and service were on point all night, and the presentation was absolutely amazing. Every dish was prepared with real care and paired well with the wines. Our guests couldn't stop talking about it. Highly recommended, and we'll definitely be using them again!</p></blockquote>
+        </article>
+        <article class="client-review" aria-label="Review by Arthur Davies">
+          <p class="review-author"><strong>Arthur Davies</strong> · <time datetime="2026-10-26">26 Oct 2026</time> · Bark</p>
+          
+          <blockquote><p>Very professional and a pleasure to deal with. Food was delicious and staff made the night effortless for us.</p></blockquote>
+        </article>
+        <article class="client-review" aria-label="Review by Reshma">
+          <p class="review-author"><strong>Reshma</strong> · <time datetime="2025-12-08">08 Dec 2025</time> · Bark</p>
+          
+          <blockquote><p>Jose and his team were excellent! They arrived on time and produced a spread fit for a king! Will definitely use them again.</p></blockquote>
+        </article>
+      </div>
       <a class="button" href="https://www.bark.com/en/za/company/paprika-culinary-creations---crafting-exceptional-culinary-experiences/NOLOE/?show_reviews=true&amp;review_source=share_link" target="_blank" rel="noopener noreferrer">Leave a review on Bark</a>
     </section>
 
